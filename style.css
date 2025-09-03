@@ -1,0 +1,40 @@
+
+a{
+    color: #fff;
+    text-decoration: none;
+}
+
+header, footer {
+    background-color: #2a7ae2;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+header ul {
+    list-style: none;    
+}
+
+.titulo {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #fff;
+}
+
+.parrafo {
+    font-size: 1rem;
+    color: #444;
+}
+
+.fondo-primario {
+    background-color: #2a7ae2;
+    color: #fff;
+}
+
+.fondo-secundario {
+    background-color: #e2e2e2;
+    color: #222;
+}
+
+.texto-acento {
+    color: #e67e22;
+    font-weight: bold;
+}
